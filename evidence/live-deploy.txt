@@ -1,9 +1,9 @@
-=== Week 12 live deploy check, account 198811874138, us-east-1 ===
+=== Week 12 live deploy check, account REDACTED, us-east-1 ===
 Recorded: 2026-11-11T19:16:49Z
 
 === make deploy ===
 Apply complete! Resources: 24 added, 0 changed, 0 destroyed.
-assets_bucket = "seceng-iac-gate-assets-198811874138"
+assets_bucket = "seceng-iac-gate-assets-REDACTED"
 private_subnet_id = "subnet-0821ed859da03f2cc"
 public_subnet_id = "subnet-0d6b80272b9981605"
 vpc_id = "vpc-0c44ecbb359de9fa6"
