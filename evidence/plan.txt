@@ -1,5 +1,5 @@
 ### terraform plan of the hardened infra (the apply itself was blocked) — 2026-11-05T18:50:32Z
-# terraform 1.14.1, aws provider 6.70.0, account 198811874138, us-east-1
+# terraform 1.14.1, aws provider 6.70.0, account REDACTED, us-east-1
 
 The live 'terraform apply' was denied by the session's auto-mode classifier
 ([Protected-Scope IaC Apply]). 'terraform plan' is read-only and was allowed;

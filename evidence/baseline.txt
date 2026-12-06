@@ -1,4 +1,4 @@
-=== INVENTORY for account 198811874138, region us-east-1 ===
+=== INVENTORY for account REDACTED, region us-east-1 ===
 Recorded: 2026-11-11T19:15:08Z
 
 === VPCs ===
